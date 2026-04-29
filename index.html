@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkillCraft Task 1 - Responsive Landing Page</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar" id="navbar">
+      <div class="logo">Skill<span>Craft</span></div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="menu-btn" id="menuBtn">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero section" id="home">
+    <div class="hero-content">
+      <p class="tag">Interactive • Responsive • Modern</p>
+      <h1>Create Stunning <span>Landing Pages</span></h1>
+      <p class="hero-text">
+        A professional and modern responsive landing page with a fixed navigation
+        menu that changes style on scroll and interactive hover effects for menu items.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#features" class="btn primary-btn">Explore More</a>
+        <a href="#contact" class="btn secondary-btn">Get Started</a>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <div class="glass-box">
+        <i class="fa-solid fa-laptop-code"></i>
+        <h3>Modern UI</h3>
+        <p>Clean layout, premium design, and professional animations.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about section reveal" id="about">
+    <div class="section-title">
+      <p>Who We Are</p>
+      <h2>About This Project</h2>
+    </div>
+
+    <div class="about-container">
+      <div class="about-card">
+        <i class="fa-solid fa-layer-group"></i>
+        <h3>Responsive Layout</h3>
+        <p>
+          This page is fully responsive and adapts smoothly across mobile,
+          tablet, and desktop screens.
+        </p>
+      </div>
+
+      <div class="about-card">
+        <i class="fa-solid fa-wand-magic-sparkles"></i>
+        <h3>Interactive Design</h3>
+        <p>
+          Hover effects, scroll transitions, and elegant styling make the
+          interface more engaging and user-friendly.
+        </p>
+      </div>
+
+      <div class="about-card">
+        <i class="fa-solid fa-rocket"></i>
+        <h3>Professional Feel</h3>
+        <p>
+          The page uses a modern color palette, smooth spacing, and polished
+          components to look industry-ready.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features section reveal" id="features">
+    <div class="section-title">
+      <p>What You Get</p>
+      <h2>Core Features</h2>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-box">
+        <i class="fa-solid fa-thumbtack"></i>
+        <h3>Fixed Navbar</h3>
+        <p>The navigation bar remains visible on all sections for better usability.</p>
+      </div>
+
+      <div class="feature-box">
+        <i class="fa-solid fa-arrow-pointer"></i>
+        <h3>Hover Effects</h3>
+        <p>Menu items react beautifully when the user hovers over them.</p>
+      </div>
+
+      <div class="feature-box">
+        <i class="fa-solid fa-arrows-up-down-left-right"></i>
+        <h3>Responsive Design</h3>
+        <p>The website layout adjusts perfectly for different screen sizes.</p>
+      </div>
+
+      <div class="feature-box">
+        <i class="fa-solid fa-scroll"></i>
+        <h3>Scroll Styling</h3>
+        <p>Navbar color and shadow change dynamically when the page is scrolled.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="services section reveal" id="services">
+    <div class="section-title">
+      <p>What We Offer</p>
+      <h2>Our Services</h2>
+    </div>
+
+    <div class="services-container">
+      <div class="service-card">
+        <h3>Web Design</h3>
+        <p>Beautiful and modern website layouts with premium visual appeal.</p>
+      </div>
+
+      <div class="service-card">
+        <h3>UI Development</h3>
+        <p>Responsive interfaces built using HTML, CSS, and JavaScript.</p>
+      </div>
+
+      <div class="service-card">
+        <h3>Frontend Projects</h3>
+        <p>Interactive, smooth, and professional project implementation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact section reveal" id="contact">
+    <div class="section-title">
+      <p>Let’s Connect</p>
+      <h2>Contact Us</h2>
+    </div>
+
+    <div class="contact-container">
+      <div class="contact-info">
+        <h3>Build Something Amazing</h3>
+        <p>
+          This task shows how a fixed navigation menu can be enhanced with
+          hover effects, scrolling interactions, and responsive sections.
+        </p>
+      </div>
+
+      <form class="contact-form">
+        <input type="text" placeholder="Enter your name" />
+        <input type="email" placeholder="Enter your email" />
+        <textarea rows="5" placeholder="Enter your message"></textarea>
+        <button type="submit" class="btn primary-btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 SkillCraft Landing Page | Designed by Sakshi</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
